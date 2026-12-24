@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Mocha733 🎸
 
-<!--
-**Mocha733/Mocha733** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Network engineer. Here for the commits.
 
-Here are some ideas to get you started:
+> Greetings! Data engineer • Python • Portuguese, English & a bit of Slovak 🎸
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I build with:** JavaScript & Node.js, Go & Docker, Bash, Python, C++ & Python, SQL & PostgreSQL, JavaScript
+
+### Things I'm into
+
+- developer tooling
+- Python
+
+### When I'm not coding
+
+- Never far from trail running
+- Weekends are for side projects and long walks
+
+### A few things about me
+
+- 💬 Ask me about databases
+- ⚡ Loves vinyl records and 3D printing
+- 🎯 Interested in developer tooling and Python
+
+---
+
+_Programs must be written for people to read. — Harold Abelson_
